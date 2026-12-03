@@ -3,11 +3,10 @@
 - Paper: [AlphaEvolve: A coding agent for scientific and algorithmic discovery](https://arxiv.org/abs/2506.13131)
 - Year: 2025
 - Source checked: v1, selected sections; [full text](https://arxiv.org/html/2506.13131v1)
-- Version read: not recorded
+- Version read: v1
 - Topics: algorithm discovery; program evolution; meta-prompts
-- Reading status: queued
+- Reading status: read
 - Reproduction status: not attempted
-- Reader:
 - Last reading update:
 
 ## Source summary
