@@ -21,6 +21,7 @@ All papers start as **queued**. Starter summaries describe author-reported findi
 | [Promptbreeder: Self-Referential Self-Improvement via Prompt Evolution](https://arxiv.org/abs/2309.16797) | 2023 | Evolving task prompts and the prompts that mutate them | [Notes](papers/2023-promptbreeder.md) |
 | [EvoPrompt: Connecting LLMs with Evolutionary Algorithms Yields Powerful Prompt Optimizers](https://arxiv.org/abs/2309.08532) | 2023 | Evolutionary optimization of task prompts | [Notes](papers/2023-evoprompt.md) |
 | [FunSearch: Mathematical discoveries from program search with large language models](https://www.nature.com/articles/s41586-023-06924-6) | 2023 online; 2024 volume | Discovering algorithms using a supplied evaluator | [Notes](papers/2023-funsearch.md) |
+| [Automated Design of Agentic Systems](https://arxiv.org/abs/2408.08435) | 2024 | Searching over agent designs written in code | [Notes](papers/2024-adas.md) |
 | [AlphaEvolve: A coding agent for scientific and algorithmic discovery](https://arxiv.org/abs/2506.13131) | 2025 | Evolving programs and discovery prompts | [Notes](papers/2025-alphaevolve.md) |
 | [GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning](https://arxiv.org/abs/2507.19457) | 2025 | Revising prompts from traces and feedback | [Notes](papers/2025-gepa.md) |
 | [ShinkaEvolve: Towards Open-Ended And Sample-Efficient Program Evolution](https://arxiv.org/abs/2509.19349) | 2025 | Sample-efficient program evolution | [Notes](papers/2025-shinkaevolve.md) |
