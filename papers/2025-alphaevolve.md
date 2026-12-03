@@ -49,3 +49,6 @@ Not started. Separate exact mathematical verification from tests of numerical co
 
 - [FunSearch](2023-funsearch.md)
 - [EvoX](2026-evox.md)
+- [Promptbreeder](2023-promptbreeder.md) — evolves task prompts and mutation prompts.
+- [GEPA](2025-gepa.md) — revises prompts using feedback from executions.
+- [EvoPrompt](2023-evoprompt.md) — gives an explicit evolutionary prompt-optimization loop.
